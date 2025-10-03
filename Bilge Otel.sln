@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bilge Otel", "Bilge Otel\Bilge Otel.csproj", "{24F4D9D6-F12F-498D-A074-7C49D5BE8FA7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{24F4D9D6-F12F-498D-A074-7C49D5BE8FA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24F4D9D6-F12F-498D-A074-7C49D5BE8FA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24F4D9D6-F12F-498D-A074-7C49D5BE8FA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24F4D9D6-F12F-498D-A074-7C49D5BE8FA7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {63B8A3F9-79B0-4AE0-AF47-68E8B0CE222E}
+	EndGlobalSection
+EndGlobal

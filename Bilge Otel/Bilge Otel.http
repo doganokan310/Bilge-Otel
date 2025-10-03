@@ -1,0 +1,6 @@
+@Bilge_Otel_HostAddress = http://localhost:5240
+
+GET {{Bilge_Otel_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
